@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lykos – Guilde Wakfu</title>
+  <meta name="description" content="Lykos – Guilde francophone sur Wakfu. Recrutement, événements, entraide, artisanat et PvM/PvP. Rejoins la meute !" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0c1620;           /* fond nuit */
+      --bg-2:#101d2a;         /* cartes */
+      --ink:#e7f6ff;          /* texte */
+      --muted:#9ab8c8;        /* texte secondaire */
+      --brand:#00c6b8;        /* turquoise wakfu */
+      --brand-2:#3a86ff;      /* bleu accent */
+      --danger:#b848ff;       /* violet accent */
+      --ok:#2dd4bf;           /* mint */
+      --ring: 0 0 0 3px rgba(0,198,184,.25);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;background: radial-gradient(1200px 600px at 80% -10%, rgba(58,134,255,.15), transparent 60%) , radial-gradient(800px 500px at -10% 20%, rgba(0,198,184,.15), transparent 55%), var(--bg);
+      color:var(--ink); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif; line-height:1.6;
+    }
+    a{color:var(--brand)}
+    img{max-width:100%; height:auto; display:block}
+    /* --- Nav --- */
+    .nav{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: saturate(1.2) blur(10px);
+      background: linear-gradient(to bottom, rgba(12,22,32,.85), rgba(12,22,32,.55));
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav__in{max-width:1100px; margin:auto; padding:10px 16px; display:flex; align-items:center; gap:18px}
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+    .brand img{width:40px; height:40px; border-radius:10px; box-shadow: var(--shadow)}
+    .brand span{font-family:Montserrat, sans-serif; font-weight:800; letter-spacing:.6px}
+    .links{margin-left:auto; display:flex; gap:14px; flex-wrap:wrap}
+    .links a{
+      text-decoration:none; color:var(--ink); padding:8px 12px; border-radius:10px;
+    }
+    .links a:hover{background:rgba(255,255,255,.06)}
+    .cta{
+      background:linear-gradient(135deg, var(--brand), var(--brand-2));
+      color:#031018; font-weight:700; border-radius:12px; padding:10px 14px; text-decoration:none; box-shadow:var(--shadow)
+    }
+    .cta:hover{filter:saturate(1.1) brightness(1.05)}
+    /* --- Hero --- */
+    .hero{
+      max-width:1100px; margin:40px auto 0; padding:40px 16px; display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center;
+    }
+    .h-title{font-family:Montserrat, sans-serif; font-weight:800; font-size: clamp(32px, 4vw, 48px); line-height:1.1; margin:0 0 14px}
+    .h-lead{color:var(--muted); margin:0 0 22px}
+    .buttons{display:flex; gap:12px; flex-wrap:wrap}
+    .btn{display:inline-block; padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:700}
+    .btn--primary{background:linear-gradient(135deg,var(--brand),var(--ok)); color:#031018; box-shadow:var(--shadow)}
+    .btn--ghost{border:1px solid rgba(255,255,255,.12); color:var(--ink)}
+    .hero-card{
+      background:linear-gradient(180deg, rgba(0,198,184,.15), rgba(58,134,255,.12)) , var(--bg-2);
+      padding:18px; border-radius:var(--radius); box-shadow:var(--shadow); border:1px solid rgba(255,255,255,.06);
+    }
+    .badge{display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border-radius:999px; background:rgba(0,198,184,.15); border:1px solid rgba(0,198,184,.35); color:var(--ok); font-weight:600}
+    /* --- Sections --- */
+    section{max-width:1100px; margin:28px auto; padding:0 16px}
+    .title{font-family:Montserrat, sans-serif; font-weight:800; font-size: clamp(22px, 3vw, 32px); margin:8px 0 18px}
+    .grid{display:grid; gap:16px}
+    .card{
+      background: var(--bg-2); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)
+    }
+    .muted{color:var(--muted)}
+    .list{margin:0; padding-left:18px}
+    .rules li{margin:8px 0}
+    /* --- Footer --- */
+    footer{margin-top:40px; padding:28px 16px; border-top:1px solid rgba(255,255,255,.06); color:var(--muted); text-align:center}
+    /* --- Responsive --- */
+    @media (max-width:900px){ .hero{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__in">
+      <a class="brand" href="#top">
+        <!-- Remplace assets/logo.png par ton fichier -->
+        <img src=""C:\Users\zimme\Pictures\Screenshots\Capture d'écran 2025-09-03 131328.png"" alt="Blason Lykos">
+        <span>LYKOS</span>
+      </a>
+      <nav class="links">
+        <a href="#presentation">Présentation</a>
+        <a href="#recrutement">Recrutement</a>
+        <a href="#activites">Activités</a>
+        <a href="#evenements">Événements</a>
+        <a href="#regles">Règles</a>
+      </nav>
+      <a class="cta" href="https://discord.gg/ton-lien" target="_blank" rel="noopener">Rejoindre la guilde</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="top" class="hero">
+    <div>
+      <p class="badge">Guilde francophone · Dathura / Aerafal</p>
+      <h1 class="h-title">Lykos — la meute veille sur le Monde des Douze</h1>
+      <p class="h-lead">Nous rassemblons des joueurs motivés autour du **PvM**, **donjons**, **stasis**, **artisanat** et des **events** communautaires. Progression chill, entraide et bonne humeur.</p>
+      <div class="buttons">
+        <a class="btn btn--primary" href="https://discord.gg/ton-lien" target="_blank" rel="noopener">Rejoindre le Discord</a>
+        <a class="btn btn--ghost" href="#recrutement">Voir le recrutement</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3 style="margin-top:0">Infos rapides</h3>
+      <ul class="list">
+        <li>👥 Taille : 30–80 membres actifs</li>
+        <li>🕒 Activité : soir & week-end (FR)</li>
+        <li>⚔️ Focus : donjons, succès, stasis</li>
+        <li>🛠️ Métiers : atelier & commandes</li>
+        <li>🎉 Events : chasses, tournois, loteries</li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- PRÉSENTATION -->
+  <section id="presentation">
+    <h2 class="title">Présentation</h2>
+    <div class="grid" style="grid-template-columns:1.1fr .9fr">
+      <article class="card">
+        <p>Fondée par des joueurs de longue date, **Lykos** valorise l’entraide, la progression commune et la bienveillance. Nous accueillons nouveaux et vétérans dans un cadre organisé mais chill.</p>
+        <p class="muted">“Courir seul est rapide, courir en meute va plus loin.”</p>
+      </article>
+      <article class="card">
+        <h3 style="margin-top:0">Valeurs</h3>
+        <ul class="list">
+          <li>Respect & fair-play</li>
+          <li>Partage de connaissances</li>
+          <li>Organisation souple, sans prise de tête</li>
+          <li>Ambiance positive sur Discord</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- RECRUTEMENT -->
+  <section id="recrutement">
+    <h2 class="title">Recrutement</h2>
+    <div class="grid" style="grid-template-columns:1fr 1fr">
+      <article class="card">
+        <h3 style="margin-top:0">Profils recherchés</h3>
+        <ul class="list">
+          <li>Joueurs actifs (casu ou tryhard), 16+</li>
+          <li>Envie de faire donjons/succès en groupe</li>
+          <li>Intérêt pour métiers & économie (optionnel)</li>
+          <li>Micro recommandé pour vocaux</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 style="margin-top:0">Comment postuler</h3>
+        <ol class="list">
+          <li>Rejoins le Discord via le bouton ci-dessous</li>
+          <li>Lis <strong>#📜・règlement</strong> puis valide</li>
+          <li>Ouvre un ticket <strong>#🎫・candidature</strong></li>
+          <li>Dispo pour un mini échange vocal</li>
+        </ol>
+        <p><a class="btn btn--primary" href="https://discord.gg/ton-lien" target="_blank" rel="noopener">Postuler sur Discord</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ACTIVITÉS -->
+  <section id="activites">
+    <h2 class="title">Activités de guilde</h2>
+    <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+      <article class="card">
+        <h3 style="margin-top:0">PvM & Donjons</h3>
+        <p>Sorties régulières, succès, stasis progressif et aide à la compo/team.</p>
+      </article>
+      <article class="card">
+        <h3 style="margin-top:0">Artisanat & Commerce</h3>
+        <p>Atelier, commandes internes, conseils d’optimisation et farming chill.</p>
+      </article>
+      <article class="card">
+        <h3 style="margin-top:0">Événements</h3>
+        <p>Soirées thématiques, chasses au trésor, défis et mini-tournois.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ÉVÉNEMENTS -->
+  <section id="evenements">
+    <h2 class="title">Événements à venir</h2>
+    <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+      <article class="card">
+        <h4 style="margin:.2rem 0">Raid Stasis</h4>
+        <p class="muted">Chaque samedi – 21h</p>
+      </article>
+      <article class="card">
+        <h4 style="margin:.2rem 0">Soirée Métiers</h4>
+        <p class="muted">Mercredi – 20h30</p>
+      </article>
+      <article class="card">
+        <h4 style="margin:.2rem 0">Chasse Loterie</h4>
+        <p class="muted">Dimanche – 18h</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- RÈGLES -->
+  <section id="regles">
+    <h2 class="title">Règles essentielles</h2>
+    <div class="card">
+      <ol class="list rules">
+        <li>Respect & bienveillance (zéro toxicité / drama).</li>
+        <li>Pas de contenu NSFW/illégal. SFW sur tous les canaux.</li>
+        <li>Utilise les bons salons et tags, pas de spam/flood.</li>
+        <li>Le staff a le dernier mot. Suis les consignes.</li>
+        <li>Pas de vente/achat IRL. Échanges IG = ok.</li>
+      </ol>
+      <p class="muted">Le règlement complet est disponible sur notre Discord.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="y"></span> Lykos — Guilde Wakfu. Site fan-made non affilié à Ankama.</p>
+  </footer>
+
+  <script>
+    // petites améliorations UX
+    document.getElementById('y').textContent = new Date().getFullYear();
+    // scroll doux
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id=a.getAttribute('href').slice(1);
+        const el=document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'})}
+      });
+    });
+  </script>
+</body>
+</html>
